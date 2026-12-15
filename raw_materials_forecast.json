@@ -1,11 +1,11 @@
 {
   "update_date": "2026-11-24",
-  "prices_date": "2026-12-12",
+  "prices_date": "2026-12-15",
   "macro": {
-    "dxy": 105.51,
-    "us10y": 4.883,
-    "usdcny": 6.6762,
-    "usdkrw": 1323.7
+    "dxy": 105.918,
+    "us10y": 4.861,
+    "usdcny": 6.6888,
+    "usdkrw": 1340.6801
   },
   "history_3y": {
     "wti": [
